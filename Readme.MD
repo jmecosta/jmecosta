@@ -1,4 +1,4 @@
-Hello :wave: - Welcome to my GitHub Account - I' Jorge
+Hello :wave: - Welcome to my GitHub Account
 
 You can reach me in
 
