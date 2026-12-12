@@ -33,7 +33,7 @@ I build the tooling that keeps large engineering codebases healthy: static analy
 
 | Project | What it does |
 |---|---|
-| [sonar-fsharp-plugin](https://github.com/jmecosta/sonar-fsharp-plugin) | SonarQube plugin adding F# analysis (51 stars) |
+| [sonar-fsharp-plugin](https://github.com/jmecosta/sonar-fsharp-plugin) | SonarQube plugin adding F# analysis (53 stars) |
 | [CxxSonarQubeRunner](https://github.com/jmecosta/CxxSonarQubeRunner) | Runs SonarQube analysis for C and C++ projects |
 | [sonar-msbuild-plugin](https://github.com/jmecosta/sonar-msbuild-plugin) | MSBuild integration for SonarQube scanning |
 | [OpenCover2SonarConverter](https://github.com/jmecosta/OpenCover2SonarConverter) | Converts OpenCover coverage to the SonarQube format |
