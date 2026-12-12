@@ -10,7 +10,6 @@ I build the automation behind large engineering software: CI/CD pipelines, build
 - **Code signing**: automated signing for Windows binaries, built on Azure Trusted Signing.
 - **Code quality**: SonarQube analysis for C, C++, C# and F#, with coverage conversion and build integrations.
 - **Cloud services**: web apps and portals (React, TypeScript), .NET product APIs, infrastructure as code with Terraform, and environment services for engineering teams.
-- **AI tooling**: MCP servers and prompt catalogs that connect engineering knowledge to developer assistants.
 - **Developer productivity**: dashboards and tooling that keep builds, pull requests and engineering knowledge easy to reach.
 
 ## Technologies
