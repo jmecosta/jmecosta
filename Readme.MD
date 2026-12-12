@@ -18,7 +18,7 @@ I build the automation behind large engineering software: CI/CD pipelines, build
 - **Languages**: C#, F#, C++, TypeScript, Python
 - **Web and cloud**: React, Node.js, .NET APIs, Terraform
 - **CI/CD and release**: GitHub Actions, Azure DevOps, MSBuild, Azure Trusted Signing
-- **Code quality**: SonarQube, OpenCover coverage
+- **Code quality**: SonarQube analysis and coverage reporting for C#, C++ and F#
 - **AI tooling**: MCP servers, prompt catalogs
 
 ## Stack
