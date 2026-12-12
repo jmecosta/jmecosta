@@ -19,7 +19,7 @@ I build the automation behind large engineering software: CI/CD pipelines, build
 - **Web and cloud**: React, Node.js, .NET APIs, Terraform
 - **CI/CD and release**: GitHub Actions, Azure DevOps, MSBuild, Azure Trusted Signing
 - **Code quality**: SonarQube analysis and coverage reporting for C#, C++ and F#
-- **AI tooling**: MCP servers, prompt catalogs
+- **AI-assisted development**: desktop tooling that gives coding agents structured, governed context from sessions, repositories and team knowledge
 
 ## Stack
 
