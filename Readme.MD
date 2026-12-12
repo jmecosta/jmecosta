@@ -30,6 +30,8 @@ I build tooling for large engineering codebases: code quality and static analysi
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=jmecosta&show_icons=true&hide=prs,issues&theme=transparent)
 
+![Private and public activity](stats.svg)
+
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=jmecosta&theme=transparent)
 
 ## Contact
