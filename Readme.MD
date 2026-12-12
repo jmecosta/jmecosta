@@ -6,7 +6,7 @@ I build the tooling that keeps large engineering codebases healthy: static analy
 
 ## Working on
 
-- **Developer tooling**: Atlas, an Electron + React + TypeScript desktop app for Tekla Structures developers (sessions, Git, CI, and governed knowledge).
+- **Developer tooling**: desktop and web dashboards for build, Git and CI workflows.
 - **Developer tooling**: desktop and web dashboards for build, Git and CI workflows.
 - **Engineering knowledge**: capturing lessons from engineering work into shared, searchable team knowledge.
 - **Code quality**: SonarQube plugins and converters for C#, F#, and C++ (OpenCover to SonarQube, Roslyn runner, MSBuild plugin).
