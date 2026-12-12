@@ -4,7 +4,7 @@ Principal DevOps Engineer at [Trimble](https://www.trimble.com), based in Espoo,
 
 I build the automation behind large engineering software: CI/CD pipelines, build and release tooling, code signing, and code quality analysis across C#, C++ and F#.
 
-## What I work on
+## Focus
 
 - **CI/CD and release engineering**: reusable GitHub Actions and build pipelines for native and .NET products, including branch and release automation.
 - **Code signing**: automated signing for Windows binaries, built on Azure Trusted Signing.
@@ -13,16 +13,13 @@ I build the automation behind large engineering software: CI/CD pipelines, build
 - **AI tooling**: MCP servers and prompt catalogs that connect engineering knowledge to developer assistants.
 - **Developer productivity**: dashboards and tooling that keep builds, pull requests and engineering knowledge easy to reach.
 
-## Open source
+## Technologies
 
-| Project | What it does |
-|---|---|
-| [AzureTrustedSignTool](https://github.com/trimble-oss/AzureTrustedSignTool) | Command-line tool for signing Windows binaries with Azure Trusted Signing |
-| [CxxSonarQubeRunner](https://github.com/jmecosta/CxxSonarQubeRunner) | Runs SonarQube analysis for C and C++ projects |
-| [OpenCover2SonarConverter](https://github.com/jmecosta/OpenCover2SonarConverter) | Converts OpenCover coverage reports to the SonarQube format |
-| [sonar-fsharp-plugin](https://github.com/jmecosta/sonar-fsharp-plugin) | SonarQube plugin adding F# analysis |
-| [sonar-msbuild-plugin](https://github.com/jmecosta/sonar-msbuild-plugin) | MSBuild integration for SonarQube scanning |
-| [sonarqube-roslyn-plugin](https://github.com/jmecosta/sonarqube-roslyn-plugin) | SonarQube plugin importing Roslyn analyzer results for C# |
+- **Languages**: C#, F#, C++, TypeScript, Python
+- **Web and cloud**: React, Node.js, .NET APIs, Terraform
+- **CI/CD and release**: GitHub Actions, Azure DevOps, MSBuild, Azure Trusted Signing
+- **Code quality**: SonarQube, OpenCover coverage
+- **AI tooling**: MCP servers, prompt catalogs
 
 ## Stack
 
