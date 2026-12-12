@@ -9,6 +9,8 @@ I build the automation behind large engineering software: CI/CD pipelines, build
 - **CI/CD and release engineering**: reusable GitHub Actions and build pipelines for native and .NET products, including branch and release automation.
 - **Code signing**: automated signing for Windows binaries, built on Azure Trusted Signing.
 - **Code quality**: SonarQube analysis for C, C++, C# and F#, with coverage conversion and build integrations.
+- **Cloud services**: web apps and portals (React, TypeScript), .NET product APIs, infrastructure as code with Terraform, and environment services for engineering teams.
+- **AI tooling**: MCP servers and prompt catalogs that connect engineering knowledge to developer assistants.
 - **Developer productivity**: dashboards and tooling that keep builds, pull requests and engineering knowledge easy to reach.
 
 ## Open source
@@ -28,6 +30,8 @@ I build the automation behind large engineering software: CI/CD pipelines, build
 ![F#](https://img.shields.io/badge/F%23-378BC1?style=flat-square&logo=fsharp&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
