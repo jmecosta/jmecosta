@@ -2,12 +2,13 @@
 
 Principal DevOps Engineer at [Trimble](https://www.trimble.com), based in Espoo, Finland.
 
-I build the tooling that keeps large engineering codebases healthy: static analysis and code quality pipelines, CI/CD for native and .NET products, developer dashboards, and AI-assisted knowledge bases for engineering teams. Most of my day is spent on Tekla Structures and the Atlas developer tools around it.
+I build the tooling that keeps large engineering codebases healthy: static analysis and code quality pipelines, CI/CD for native and .NET products, developer dashboards, and engineering knowledge tools for teams.
 
 ## Working on
 
 - **Developer tooling**: Atlas, an Electron + React + TypeScript desktop app for Tekla Structures developers (sessions, Git, CI, and governed knowledge).
-- **Engineering knowledge bases**: Sharlie, which captures lessons from engineering sessions into team KBs.
+- **Developer tooling**: desktop and web dashboards for build, Git and CI workflows.
+- **Engineering knowledge**: capturing lessons from engineering work into shared, searchable team knowledge.
 - **Code quality**: SonarQube plugins and converters for C#, F#, and C++ (OpenCover to SonarQube, Roslyn runner, MSBuild plugin).
 - **Open source**: small contributions to the [trimble-oss](https://github.com/trimble-oss) and [buildingSMART](https://github.com/buildingSMART) communities.
 
