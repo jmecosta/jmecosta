@@ -20,8 +20,7 @@ I build the automation behind large engineering software: CI/CD pipelines, build
 | [OpenCover2SonarConverter](https://github.com/jmecosta/OpenCover2SonarConverter) | Converts OpenCover coverage reports to the SonarQube format |
 | [sonar-fsharp-plugin](https://github.com/jmecosta/sonar-fsharp-plugin) | SonarQube plugin adding F# analysis |
 | [sonar-msbuild-plugin](https://github.com/jmecosta/sonar-msbuild-plugin) | MSBuild integration for SonarQube scanning |
-| [Atlassian.Jira.RestApi](https://github.com/jmecosta/Atlassian.Jira.RestApi) | C# client library for the Jira REST API |
-| [BuildReactor](https://github.com/jmecosta/BuildReactor) | Developer notifications and dashboard for build status |
+| [sonarqube-roslyn-plugin](https://github.com/jmecosta/sonarqube-roslyn-plugin) | SonarQube plugin importing Roslyn analyzer results for C# |
 
 ## Stack
 
